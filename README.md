@@ -71,3 +71,11 @@ Static site with no build step and no third-party scripts or fonts: `index.html`
 
 ## 📄 License
 Free to use, proprietary closed-source software © 2026 Ziv Shabat. All rights reserved. Unauthorized copying, redistribution of modified binaries, decompilation or reverse engineering is prohibited. Supported by voluntary donations.
+
+---
+
+## 🐳 Run the website with Docker
+```bash
+docker compose up -d --build
+```
+Then open <http://localhost:8080>. (The Windows app itself is a desktop program and is not containerized.)
