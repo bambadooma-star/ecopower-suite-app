@@ -3,25 +3,25 @@
 Official public repository for **EcoPower Suite** — the intelligent Windows desktop utility for hardware energy optimization, power-scheme management, DDC/CI monitor dimming, AI/bot workload protection and battery-life maximization.
 
 🌐 **Website**: <https://bambadooma-star.github.io/ecopower-suite-app/>  
-📦 **Latest release**: [v1.1.7](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.1.7)  
+📦 **Latest release**: [v1.2.0](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.2.0)  
 🤖 **AI documentation**: [llms.txt](https://bambadooma-star.github.io/ecopower-suite-app/llms.txt)
 
 ---
 
 ## ⚡ Download
-- **Executable**: [EcoPowerSuite.exe (v1.1.7)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.1.7/EcoPowerSuite.exe)
+- **Executable**: [EcoPowerSuite.exe (v1.2.0)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.2.0/EcoPowerSuite.exe)
 - **Direct mirror**: [downloads/EcoPowerSuite.exe](https://bambadooma-star.github.io/ecopower-suite-app/downloads/EcoPowerSuite.exe)
-- **Size**: 16.1 MB (single file, no installer)
+- **Size**: 16.2 MB (single file, no installer)
 - **Platform**: Windows 10 & 11 (64-bit, x86_64)
 - **Release date**: 2026-12-19
-- **SHA-256**: `21BA2A9444FAB33C5A2FC4F1E546A09EDC8B51A6119725AC6BB436D219B7E102`
+- **SHA-256**: `E77DC25F876DEFE62B7417AE84382E5B6D517D0E8F89A55189A3DE7FCFD6F5A1`
 
 ### 🔑 Verify the download (PowerShell)
 ```powershell
 Get-FileHash .\EcoPowerSuite.exe -Algorithm SHA256
 ```
 The output must match the SHA-256 above. You can also look the hash up on VirusTotal:
-<https://www.virustotal.com/gui/file/21BA2A9444FAB33C5A2FC4F1E546A09EDC8B51A6119725AC6BB436D219B7E102> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
+<https://www.virustotal.com/gui/file/E77DC25F876DEFE62B7417AE84382E5B6D517D0E8F89A55189A3DE7FCFD6F5A1> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
 
 ---
 
