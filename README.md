@@ -3,25 +3,25 @@
 Official public repository for **EcoPower Suite** — the intelligent Windows desktop utility for hardware energy optimization, power-scheme management, DDC/CI monitor dimming, AI/bot workload protection and battery-life maximization.
 
 🌐 **Website**: <https://bambadooma-star.github.io/ecopower-suite-app/>  
-📦 **Latest release**: [v1.3.7](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.3.7)  
+📦 **Latest release**: [v1.5.0](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.5.0)  
 🤖 **AI documentation**: [llms.txt](https://bambadooma-star.github.io/ecopower-suite-app/llms.txt)
 
 ---
 
 ## ⚡ Download
-- **Executable**: [EcoPowerSuite.exe (v1.3.7)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.3.7/EcoPowerSuite.exe)
+- **Executable**: [EcoPowerSuite.exe (v1.5.0)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.5.0/EcoPowerSuite.exe)
 - **Direct mirror**: [downloads/EcoPowerSuite.exe](https://bambadooma-star.github.io/ecopower-suite-app/downloads/EcoPowerSuite.exe)
-- **Size**: 15.8 MB (single file, no installer)
+- **Size**: 16.7 MB (single file, no installer)
 - **Platform**: Windows 10 & 11 (64-bit, x86_64)
-- **Release date**: 2026-12-19
-- **SHA-256**: `04E5501AFBAB337466570B133FAC8A51CD72B027E383A0349D1EEC32E4835836`
+- **Release date**: 2026-12-22
+- **SHA-256**: `ECAB3B0AFCC99146DA12A4D52EDF050823875D9FBB815A4D10E08D95174CEE44`
 
 ### 🔑 Verify the download (PowerShell)
 ```powershell
 Get-FileHash .\EcoPowerSuite.exe -Algorithm SHA256
 ```
 The output must match the SHA-256 above. You can also look the hash up on VirusTotal:
-<https://www.virustotal.com/gui/file/04E5501AFBAB337466570B133FAC8A51CD72B027E383A0349D1EEC32E4835836> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
+<https://www.virustotal.com/gui/file/ECAB3B0AFCC99146DA12A4D52EDF050823875D9FBB815A4D10E08D95174CEE44> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
 
 ---
 
@@ -30,7 +30,7 @@ The output must match the SHA-256 above. You can also look the hash up on VirusT
 - Smoother, faster UI — background commands no longer block the window.
 - Non-blocking brightness control with correct DDC/CI range scaling.
 - **Fixes**: brightness no longer reset to 100% on launch · electricity tariff setting now applies · true year-to-date savings · shutdown snooze really reschedules · CLI `--status` detects Eco correctly · laptop brightness via CLI works.
-- Automatic updates, always on and verified before installing.
+- Update checks with verified installs; automatic installation is optional and off by default.
 
 ---
 
@@ -49,7 +49,7 @@ The output must match the SHA-256 above. You can also look the hash up on VirusT
 
 ## 🛡️ Security & Privacy
 - **Verify it yourself**: published SHA-256 checksum and a VirusTotal hash-lookup/upload link — don't take our word for it.
-- **No telemetry, no accounts, no ads.** Power control runs through local Windows APIs. The only network activity is the **automatic update check and download from GitHub** (`api.github.com` / `github.com` releases), at launch and every 6 hours. Each update is verified before it is installed.
+- **No telemetry, no accounts, no ads.** Power control runs through local Windows APIs. The only network activity is the **automatic update check and download from GitHub** (`api.github.com` / `github.com` releases), at launch and every 6 hours. Each update is verified before it is installed, and it is installed only after you confirm, unless you turn on Auto updates.
 - **Non-destructive**: no kernel drivers, no permanent system modifications. *Exit & Restore* returns the power plan to Balanced; remove the app by deleting the single file.
 - **Windows SmartScreen**: for a new, unsigned free utility Windows may show *Unknown publisher*. Click **More info → Run anyway** after confirming the SHA-256 matches.
 
