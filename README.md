@@ -3,25 +3,25 @@
 Official public repository for **EcoPower Suite** — the intelligent Windows desktop utility for hardware energy optimization, power-scheme management, DDC/CI monitor dimming, AI/bot workload protection and battery-life maximization.
 
 🌐 **Website**: <https://bambadooma-star.github.io/ecopower-suite-app/>  
-📦 **Latest release**: [v1.6.1](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.6.1)  
+📦 **Latest release**: [v1.6.2](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.6.2)  
 🤖 **AI documentation**: [llms.txt](https://bambadooma-star.github.io/ecopower-suite-app/llms.txt)
 
 ---
 
 ## ⚡ Download
-- **Executable**: [EcoPowerSuite.exe (v1.6.1)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.6.1/EcoPowerSuite.exe)
+- **Executable**: [EcoPowerSuite.exe (v1.6.2)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.6.2/EcoPowerSuite.exe)
 - **Direct mirror**: [downloads/EcoPowerSuite.exe](https://bambadooma-star.github.io/ecopower-suite-app/downloads/EcoPowerSuite.exe)
 - **Size**: 16.7 MB (single file, no installer)
 - **Platform**: Windows 10 & 11 (64-bit, x86_64)
 - **Release date**: 2026-12-22
-- **SHA-256**: `97ECAF7282F7AAA001EC960CCAEF7E60AD6CB0D9B11AB865CF80891E9E816F74`
+- **SHA-256**: `7ACAC68068DD78B4FAEAC6500DAA91C4C9E37599702754C5FA0B6C852919459A`
 
 ### 🔑 Verify the download (PowerShell)
 ```powershell
 Get-FileHash .\EcoPowerSuite.exe -Algorithm SHA256
 ```
 The output must match the SHA-256 above. You can also look the hash up on VirusTotal:
-<https://www.virustotal.com/gui/file/97ECAF7282F7AAA001EC960CCAEF7E60AD6CB0D9B11AB865CF80891E9E816F74> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
+<https://www.virustotal.com/gui/file/7ACAC68068DD78B4FAEAC6500DAA91C4C9E37599702754C5FA0B6C852919459A> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
 
 ---
 
