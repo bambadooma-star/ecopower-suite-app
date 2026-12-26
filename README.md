@@ -3,25 +3,25 @@
 Official public repository for **EcoPower Suite** — the intelligent Windows desktop utility for hardware energy optimization, power-scheme management, DDC/CI monitor dimming, AI/bot workload protection and battery-life maximization.
 
 🌐 **Website**: <https://bambadooma-star.github.io/ecopower-suite-app/>  
-📦 **Latest release**: [v1.9.0](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.9.0)  
+📦 **Latest release**: [v1.9.1](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.9.1)  
 🤖 **AI documentation**: [llms.txt](https://bambadooma-star.github.io/ecopower-suite-app/llms.txt)
 
 ---
 
 ## ⚡ Download
-- **Executable**: [EcoPowerSuite.exe (v1.9.0)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.9.0/EcoPowerSuite.exe)
+- **Executable**: [EcoPowerSuite.exe (v1.9.1)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.9.1/EcoPowerSuite.exe)
 - **Direct mirror**: [downloads/EcoPowerSuite.exe](https://bambadooma-star.github.io/ecopower-suite-app/downloads/EcoPowerSuite.exe)
 - **Size**: 16.8 MB (single file, no installer)
 - **Platform**: Windows 10 & 11 (64-bit, x86_64)
-- **Release date**: 2026-12-25
-- **SHA-256**: `5D9A89F44A68286AFBBD40CD4E800347595889E7C63E7C9ECBC84B0FBDE18584`
+- **Release date**: 2026-12-26
+- **SHA-256**: `94AE869A6C6F1E4BCDAB0E3E9292D6AEF4F7BBEB8789E63886790552F2255736`
 
 ### 🔑 Verify the download (PowerShell)
 ```powershell
 Get-FileHash .\EcoPowerSuite.exe -Algorithm SHA256
 ```
 The output must match the SHA-256 above. You can also look the hash up on VirusTotal:
-<https://www.virustotal.com/gui/file/5D9A89F44A68286AFBBD40CD4E800347595889E7C63E7C9ECBC84B0FBDE18584> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
+<https://www.virustotal.com/gui/file/94AE869A6C6F1E4BCDAB0E3E9292D6AEF4F7BBEB8789E63886790552F2255736> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
 
 ---
 
