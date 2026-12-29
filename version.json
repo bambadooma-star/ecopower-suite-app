@@ -1,0 +1,10 @@
+{
+    "version": "2.1.1",
+    "tag_name": "v2.1.1",
+    "published_at": "2026-12-29",
+    "download_url": "https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v2.1.1/EcoPowerSuite.exe",
+    "mirror_url": "https://bambadooma-star.github.io/ecopower-suite-app/downloads/EcoPowerSuite.exe",
+    "sha256": "3C3A1258613BB04DDD63143F52CA1E882B598C1BC04CAA320B6EA4B456DC4FEB",
+    "size": 17729536,
+    "release_notes": "Added static GitHub Pages version.json fallback when api.github.com returns HTTP 403/429/5xx (HTTPS + SHA-256 verified), plus documented relaunch contract and scripts/relaunch.ps1."
+}
