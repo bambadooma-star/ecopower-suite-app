@@ -3,25 +3,25 @@
 Official public repository for **EcoPower Suite** — the intelligent Windows desktop utility for hardware energy optimization, power-scheme management, DDC/CI monitor dimming, AI/bot workload protection and battery-life maximization.
 
 🌐 **Website**: <https://bambadooma-star.github.io/ecopower-suite-app/>  
-📦 **Latest release**: [v1.9.2](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v1.9.2)  
+📦 **Latest release**: [v2.0.0](https://github.com/bambadooma-star/ecopower-suite-app/releases/tag/v2.0.0)  
 🤖 **AI documentation**: [llms.txt](https://bambadooma-star.github.io/ecopower-suite-app/llms.txt)
 
 ---
 
 ## ⚡ Download
-- **Executable**: [EcoPowerSuite.exe (v1.9.2)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v1.9.2/EcoPowerSuite.exe)
+- **Executable**: [EcoPowerSuite.exe (v2.0.0)](https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v2.0.0/EcoPowerSuite.exe)
 - **Direct mirror**: [downloads/EcoPowerSuite.exe](https://bambadooma-star.github.io/ecopower-suite-app/downloads/EcoPowerSuite.exe)
-- **Size**: 16.8 MB (single file, no installer)
+- **Size**: 16.9 MB (single file, no installer)
 - **Platform**: Windows 10 & 11 (64-bit, x86_64)
-- **Release date**: 2026-12-26
-- **SHA-256**: `75589779CC774AD12118F98289F23450AF0D5DAC60BE9F9EDC285F904534AE26`
+- **Release date**: 2026-12-29
+- **SHA-256**: `D9EBBF414DE78B2E552C0CA9397F79907853B189DE655EF8DB91411DF96270D3`
 
 ### 🔑 Verify the download (PowerShell)
 ```powershell
 Get-FileHash .\EcoPowerSuite.exe -Algorithm SHA256
 ```
 The output must match the SHA-256 above. You can also look the hash up on VirusTotal:
-<https://www.virustotal.com/gui/file/75589779CC774AD12118F98289F23450AF0D5DAC60BE9F9EDC285F904534AE26> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
+<https://www.virustotal.com/gui/file/D9EBBF414DE78B2E552C0CA9397F79907853B189DE655EF8DB91411DF96270D3> (or upload the file at <https://www.virustotal.com/gui/home/upload>) and review the engines' verdicts yourself.
 
 ---
 
