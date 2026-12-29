@@ -1,10 +1,10 @@
 {
-    "version": "2.1.1",
-    "tag_name": "v2.1.1",
+    "version": "2.2.0",
+    "tag_name": "v2.2.0",
     "published_at": "2026-12-29",
-    "download_url": "https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v2.1.1/EcoPowerSuite.exe",
+    "download_url": "https://github.com/bambadooma-star/ecopower-suite-app/releases/download/v2.2.0/EcoPowerSuite.exe",
     "mirror_url": "https://bambadooma-star.github.io/ecopower-suite-app/downloads/EcoPowerSuite.exe",
-    "sha256": "3C3A1258613BB04DDD63143F52CA1E882B598C1BC04CAA320B6EA4B456DC4FEB",
-    "size": 17729536,
-    "release_notes": "Added static GitHub Pages version.json fallback when api.github.com returns HTTP 403/429/5xx (HTTPS + SHA-256 verified), plus documented relaunch contract and scripts/relaunch.ps1."
+    "sha256": "4C065F660427C36567D48210CEE65562010B235BB0E579E2BFE0AABE714899D4",
+    "size": 14874112,
+    "release_notes": "Added configurable auto-return from Max Performance to Balanced (default 60 min, even when selected manually) with live Dashboard countdown and Settings control. Also includes trimmed Nuitka build (-21.7% C code, 14.2 MB exe)."
 }
